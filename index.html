@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE LAST COLOR : QUIZ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" id="brandHome"><span class="brand-dot"></span> THE LAST COLOR</a>
+      <span class="top-note">A little journey to find your color</span>
+    </header>
+
+    <section class="screen active" id="homeScreen">
+      <div class="home-content"><h1>THE LAST<br><em>COLOR</em></h1><button class="primary-btn" id="startBtn">เริ่มการเดินทาง <span>→</span></button></div>
+    </section>
+
+    <section class="screen story-screen" id="storyScreen">
+      <div class="story-content"><h2>สีสันที่กำลังเลือนหาย</h2>
+      <div class="story-text-panel"><p>Imagine City เคยเป็นเมืองที่มีสีสันและชีวิตชีวา ผู้คนอาศัยอยู่ร่วมกับสิ่งมหัศจรรย์ที่เกิดจากจินตนาการ ทุกวันเต็มไปด้วยแสงสีและเรื่องราวที่ไม่เหมือนกัน</p>
+      <p>แต่เมื่อสีสันเริ่มเลือนหาย เมืองทั้งเมืองก็เงียบลง เหลือเพียงซุ้มทางเข้าและเหล่าผู้เดินทางที่ยังไม่ยอมแพ้ พวกเขาเชื่อว่าสีสุดท้ายยังรออยู่ที่ไหนสักแห่ง</p>
+      <p>เสียงลึกลับบอกว่า การค้นหาครั้งนี้ไม่ได้ขึ้นอยู่กับว่าใครเก่งที่สุด แต่ขึ้นอยู่กับว่าแต่ละคนมองโลกและเลือกเดินไปในแบบของตัวเองอย่างไร</p></div>
+      <button class="primary-btn" id="storyNext">ออกตามหาสี <span>→</span></button></div>
+    </section>
+
+    <section class="screen" id="instructionScreen">
+      <div class="instruction-card"><div class="instruction-icon">✦</div><h2>วิธีเล่น</h2>
+      <p>ตอบคำถามทั้ง 8 ข้อ โดยเลือกคำตอบที่ตรงกับตัวเธอมากที่สุด</p>
+      <p>ทุกคำตอบจะช่วยเผยให้เห็นสีสันและตัวตนที่ซ่อนอยู่ในตัวเธอ</p>
+      <p>ไม่มีคำตอบถูกหรือผิด เลือกตามความรู้สึกได้เลย</p>
+      <button class="primary-btn" id="instructionNext">เริ่มตอบคำถาม <span>→</span></button></div>
+    </section>
+    <section class="screen story-screen" id="beforeQ1Screen">
+      <div class="story-content"><h2>ออกเดินทางตามหาสี</h2>
+      <div class="story-text-panel"><p>ก่อนออกเดินทาง ลองเปิดใจให้กับทุกคำถาม แล้วเลือกคำตอบที่ตรงกับความรู้สึกของตัวเองในตอนนั้น</p><p><strong>วิธีเล่น</strong><br>ตอบคำถามทั้งหมด 8 ข้อ โดยเลือกตัวเลือกที่รู้สึกว่าเป็นตัวเองที่สุด</p><p>ไม่ต้องคิดว่าคำตอบไหนดีกว่ากัน เลือกตามใจตัวเองได้เลย เพราะไม่มีคำตอบถูกหรือผิด</p></div>
+      <button class="primary-btn" id="beforeQ1Next">เริ่มต้น <span>→</span></button></div>
+    </section>
+
+    <section class="screen story-screen" id="midStoryScreen">
+      <div class="story-content"><h2>ร่องรอยของสีสุดท้าย</h2>
+      <div class="story-text-panel"><p>เมื่อออกจากเมือง พวกเธอพบเส้นทางที่ทอดผ่านภูเขาและท้องฟ้าที่เต็มไปด้วยแสงประหลาด ราวกับมีบางสิ่งกำลังนำทางอยู่</p>
+      <p>แสงนั้นจะสว่างขึ้นทุกครั้งที่พวกเธอใช้ความคิด มองเห็นสิ่งที่คนอื่นมองข้าม กล้าทดลอง หรือเลือกช่วยเหลือใครบางคน ร่องรอยของสีจึงค่อย ๆ ปรากฏตามทาง</p>
+      <p>ตอนนี้เหลือเพียงก้าวต่อไปเพื่อค้นหาว่าสีที่เมืองกำลังตามหา คือสีแบบไหนที่ซ่อนอยู่ในตัวเธอเอง</p></div>
+      <button class="primary-btn" id="midStoryNext">ตามหาสีต่อไป <span>→</span></button></div>
+    </section>
+
+    <section class="screen" id="quizScreen">
+      <div class="quiz-wrap">
+        <div class="quiz-heading">
+          <div><div class="section-kicker">03 — FIND YOUR COLOR</div><h2>THE LAST COLOR : QUIZ</h2></div>
+          <div class="question-count"><span id="currentNumber">01</span><small> / 08</small></div>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        <div class="question-card">
+          <div class="question-mark">Q<span id="questionNumber">1</span></div>
+          <img id="questionIllustration" class="question-illustration" alt="ภาพประกอบคำถาม"><h3 id="questionText"></h3>
+          <div class="answer-list" id="answerList"></div>
+        </div>
+        <div class="quiz-bottom"><button class="text-btn" id="backBtn">← ย้อนกลับ</button><span>เลือกคำตอบ 1 ข้อ</span></div>
+      </div>
+    </section>
+
+    <section class="screen result-screen" id="resultScreen">
+      <div class="result-overlay">
+        <div class="section-kicker">04 — YOUR COLOR IS HERE</div>
+        <img class="result-character" id="resultCharacter" alt="ตัวละครผลลัพธ์">
+        <p class="result-eyebrow">THE COLOR THAT LIVES IN YOU</p>
+        <h2 id="resultTitle">YOUR COLOR</h2>
+        <div class="result-code" id="resultCode">DGD</div>
+        <p class="result-description" id="resultDescription"></p>
+        <div class="result-details">
+          <section><h3>นิสัยและบุคลิก</h3><p id="resultPersonality"></p></section>
+          <section><h3>จุดเด่นของคุณ</h3><p id="resultStrength"></p></section>
+          <section><h3>อาชีพที่เหมาะ</h3><p id="resultCareers"></p></section>
+        </div>
+        <p class="result-note">สีสันของเมืองอาจเลือนหาย แต่สีสันในตัวเธอจะยังคงอยู่เสมอ</p>
+        <div class="result-actions">
+          <button class="primary-btn" id="retryBtn">ลองอีกครั้ง <span>↻</span></button>
+          <button class="secondary-btn" id="homeBtn">กลับหน้าหลัก</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>MADE WITH A LITTLE IMAGINATION <span>✧</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
